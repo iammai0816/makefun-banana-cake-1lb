@@ -7,7 +7,9 @@ variation ideas, and three fail-proof tips for a moist crumb, an even
 rise and a banana flavour that comes through.
 
 Run it with MAKEFUN_OUTPUT_DIR set; the program writes the recipe to
-/output/entry.txt (992 characters, inside the 1-1000 gate).
+/output/entry.txt (992 characters, inside the 1-1000 gate). One pound is
+453.592 g; the recipe rounds each pound to 454 g, so the five core
+ingredients weigh the same in grams as they do in pounds.
 """
 
 import os
